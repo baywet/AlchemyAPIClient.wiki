@@ -15,3 +15,4 @@
 `    };`  
 `    return await request.GetResponse();`  
 `}`
+also supports url or html see AlchemyUrlEntitiesRequest and AlchemyHtmlEntitiesRequest
