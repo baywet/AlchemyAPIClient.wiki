@@ -5,7 +5,6 @@
 `    var request = new AlchemyTextSentimentRequest(text, client)`  
 `    {`  
 `         ShowSourceText = true,`  
-`         ThrowExceptionsOnErrors = false`  
 `    };`  
 `    return await request.GetResponse();`  
 `}`  
