@@ -1,4 +1,4 @@
-[API Description](http://www.alchemyapi.com/api/sentiment-analysis) 
+[API Description](http://www.alchemyapi.com/api/sentiment-analysis)  
 `public async Task<AlchemySentimentResponse> GetSentiment(string text, AlchemyClient client)`  
 `{`  
 `    var request = new AlchemyTextSentimentRequest(text, client)`  
