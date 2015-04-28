@@ -1,5 +1,5 @@
 [API Description](http://www.alchemyapi.com/api/taxonomy)  
-`public async Task<AlchemyTaxonomiesResponse> GetTaxonomies(string text, AlchemyClient client)
+`public async Task<AlchemyTaxonomiesResponse> GetTaxonomies(string text, AlchemyClient client)`  
 `{`  
 `    var request = new AlchemyTextTaxonomiesRequest(text, client)`  
 `    {`  
