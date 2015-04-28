@@ -1,6 +1,5 @@
 [API Description](http://www.alchemyapi.com/api/sentiment-analysis) 
-#Not yet in the nuget but in the sources, will be pushed with version 1.2
-`public static async Task<AlchemySentimentResponse> GetSentiment(string text, AlchemyClient client)`  
+`public async Task<AlchemySentimentResponse> GetSentiment(string text, AlchemyClient client)`  
 `{`  
 `    var request = new AlchemyTextSentimentRequest(text, client)`  
 `    {`  
