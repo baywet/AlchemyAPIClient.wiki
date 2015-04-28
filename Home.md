@@ -1,13 +1,15 @@
 #Welcome to the AlchemyAPIClient wiki!  
 
-## Supported Operations for v1  
-https://github.com/baywet/AlchemyAPIClient/wiki/Concepts-Extraction  
-https://github.com/baywet/AlchemyAPIClient/wiki/Entities-Extraction  
-https://github.com/baywet/AlchemyAPIClient/wiki/Keywords-extraction  
+## Supported Operations for v1.1  
+[[Concepts-Extraction]]  
+[[Entities-Extraction]]  
+[[Keywords-extraction]]  
+[[Taxonomy-Extraction]]  
+[[Sentiment-Extraction]]  
 
 ##Plans for next versions
-https://github.com/baywet/AlchemyAPIClient/wiki/Plans-for-next-versions  
+[[Plans-for-next-versions]]  
 
 ##How to start
-https://github.com/baywet/AlchemyAPIClient/wiki/How-to-get-the-AlchemyClient  
+[[How-to-get-the-AlchemyClient]]  
 https://www.nuget.org/packages/AlchemyAPIClient/  
