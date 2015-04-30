@@ -1,8 +1,3 @@
-#V1.2  
-Support for Author and Authors extraction (you already have that kind of information via entities extraction)  
-http://www.alchemyapi.com/api/author-extraction  
-http://www.alchemyapi.com/api/authors-extraction  
-
 #V1.3  
 Support for Language extraction (you already have that information with responses)  
 http://www.alchemyapi.com/api/language-detection  
@@ -13,4 +8,22 @@ http://www.alchemyapi.com/api/relation-extraction
 
 #V1.4
 Support for combined calls  
-http://www.alchemyapi.com/api/combined-call
+http://www.alchemyapi.com/api/combined-call  
+
+#V1.5
+Publication date extraction  
+http://www.alchemyapi.com/api/publication-date  
+Feed extraction  
+http://www.alchemyapi.com/api/feed-detection  
+Micro-formats extraction  
+http://www.alchemyapi.com/api/microformats-parsing  
+
+#V1.6
+Image link extraction  
+http://www.alchemyapi.com/api/image-link-extraction  
+Image tagging extraction  
+http://www.alchemyapi.com/api/image-tagging  
+Face detection extraction  
+http://www.alchemyapi.com/api/face-detection  
+
+By version 1.6 all the API should be implemented
