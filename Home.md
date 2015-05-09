@@ -1,6 +1,6 @@
 #Welcome to the AlchemyAPIClient wiki!  
 
-## Supported Operations for v1.2  
+## Supported Operations for v1.3  
 [[Concepts-Extraction]]  
 [[Entities-Extraction]]  
 [[Keywords-extraction]]  
@@ -8,6 +8,10 @@
 [[Sentiment-Extraction]]  
 [[Authors-Extraction]]  
 [[Author-Extraction]]  
+[[Relations-Extraction]]  
+[[Language-Extraction]]  
+[[Title-Extraction]]  
+[[Text-Extraction]]  
 
 ##Plans for next versions
 [[Plans-for-next-versions]]  
