@@ -1,7 +1,3 @@
-#V1.4
-Support for combined calls  
-http://www.alchemyapi.com/api/combined-call  
-
 #V1.5
 Publication date extraction  
 http://www.alchemyapi.com/api/publication-date  
@@ -18,4 +14,8 @@ http://www.alchemyapi.com/api/image-tagging
 Face detection extraction  
 http://www.alchemyapi.com/api/face-detection  
 
-By version 1.6 all the API should be implemented
+#v1.7
+News API  
+http://www.alchemyapi.com/api/newsapi
+
+By version 1.7 all the API should be implemented
