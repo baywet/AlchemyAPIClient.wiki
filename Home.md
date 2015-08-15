@@ -11,8 +11,8 @@
 [[Relations-Extraction]]  
 [[Language-Extraction]]  
 [[Title-Extraction]]  
-[[Text-Extraction]] 
-[[Combined-call]] 
+[[Text-Extraction]]  
+[[Combined-call]]  
 
 ##Plans for next versions
 [[Plans-for-next-versions]]  
