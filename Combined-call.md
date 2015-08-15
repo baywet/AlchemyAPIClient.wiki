@@ -1,7 +1,7 @@
 [API Documentation](http://www.alchemyapi.com/api/combined-call)  
 `public async Task<AlchemyAuthorResponse> GetAuthor(Uri url, AlchemyClient client)`  
 `{`  
-`  var request = new AlchemyUrlCombinedRequest(AlchemyClientProvider.AlchemyClient.Value, new List<ICombinableAlchemyAPIRequest>(){` 
+`  var request = new AlchemyUrlCombinedRequest(AlchemyClientProvider.AlchemyClient.Value, new List<IAlchemyAPIUrlCombinableRequest>(){` 
                     `new AlchemyUrlAuthorRequest(url, AlchemyClientProvider.AlchemyClient.Value),`  
                     `new AlchemyUrlTitleRequest(url, AlchemyClientProvider.AlchemyClient.Value),`  
                     `new AlchemyUrlEntitiesRequest(url, AlchemyClientProvider.AlchemyClient.Value),`  
