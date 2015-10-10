@@ -1,6 +1,6 @@
 #Welcome to the AlchemyAPIClient wiki!  
 
-## Supported Operations for v1.4  
+## Supported Operations for v1.5  
 [[Concepts-Extraction]]  
 [[Entities-Extraction]]  
 [[Keywords-extraction]]  
@@ -13,6 +13,9 @@
 [[Title-Extraction]]  
 [[Text-Extraction]]  
 [[Combined-call]]  
+[[Publication-Date]]  
+[[Feed-Detection]]  
+[[MicroFormat-Parsing]]  
 
 ##Plans for next versions
 [[Plans-for-next-versions]]  
