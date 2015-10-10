@@ -1,11 +1,3 @@
-#V1.5
-Publication date extraction  
-http://www.alchemyapi.com/api/publication-date  
-Feed extraction  
-http://www.alchemyapi.com/api/feed-detection  
-Micro-formats extraction  
-http://www.alchemyapi.com/api/microformats-parsing  
-
 #V1.6
 Image link extraction  
 http://www.alchemyapi.com/api/image-link-extraction  
